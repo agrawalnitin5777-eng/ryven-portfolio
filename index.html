@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RYVEN STUDIO | Premium Visual Design & Gaming Banners</title>
+    
+    <meta name="description" content="RYVEN Studio specializes in high-end poster design, gaming banners, and social media visuals. Professional designs delivered fast.">
+    <meta name="keywords" content="RYVEN Studio, Graphic Design, Gaming Banners, YouTube Banners, Poster Design, Visual Arts">
+    <meta name="author" content="RYVEN">
+    
+    <meta property="og:title" content="RYVEN STUDIO | Premium Visual Design">
+    <meta property="og:description" content="Next-level visuals for creators and brands. Check out my portfolio.">
+    <meta property="og:type" content="website">
+
+    <style>
+        :root{
+            --bg:#050505;
+            --card:#0f0f0f;
+            --accent:#7c3aed; 
+            --accent2:#22c55e;
+            --text:#ffffff;
+            --muted:#9ca3af;
+        }
+
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Outfit',sans-serif;scroll-behavior:smooth}
+        body{background:radial-gradient(circle at top,#0a0a0a,#050505);color:var(--text);overflow-x:hidden}
+
+        nav{
+            display:flex;justify-content:space-between;align-items:center;
+            padding:20px 8%;position:fixed;width:100%;z-index:1000;
+            background:rgba(5,5,5,0.6);backdrop-filter:blur(12px)
+        }
+        .logo{font-size:1.5rem; font-weight:900;letter-spacing:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;color:transparent}
+
+        .btn{
+            background:linear-gradient(135deg,var(--accent),var(--accent2));
+            padding:16px 42px;border-radius:60px;color:#fff;text-decoration:none;
+            font-weight:800;transition:0.3s;border:none;cursor:pointer;display:inline-block
+        }
+        .btn:hover{transform:translateY(-6px) scale(1.05);box-shadow:0 20px 50px rgba(124,58,237,0.4)}
+
+        .hero{
+            height:100vh;display:flex;flex-direction:column;
+            justify-content:center;align-items:center;text-align:center;padding:0 10%
+        }
+        .hero h1{
+            font-size:clamp(3.5rem,10vw,7rem);
+            background:linear-gradient(90deg,#fff,#888);
+            -webkit-background-clip:text;color:transparent;line-height:1.1
+        }
+        .hero span{color:var(--accent)}
+        .hero p{color:var(--muted);margin:25px 0;max-width:600px;font-size:1.2rem}
+
+        .section{padding:120px 8%}
+        .section h2{text-align:center;margin-bottom:60px;font-size:3rem;letter-spacing:-1px}
+
+        .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+
+        .card{
+            padding:50px;border-radius:30px;
+            background:linear-gradient(145deg,#0a0a0a,#111);
+            border:1px solid rgba(255,255,255,0.05);
+            position:relative;overflow:hidden;transition:0.4s
+        }
+        .card:hover{transform:translateY(-15px);border-color:var(--accent)}
+
+        .portfolio-card{
+            height:350px;border-radius:30px;overflow:hidden;
+            background-size:cover;background-position:center;
+            transition:0.6s;position:relative;border:1px solid rgba(255,255,255,0.1)
+        }
+        .portfolio-card::after{
+            content:"";position:absolute;inset:0;
+            background:linear-gradient(to top,rgba(0,0,0,0.8),transparent)
+        }
+        .portfolio-card:hover{transform:scale(1.03)}
+
+        .cta{text-align:center;background:rgba(124,58,237,0.05);border-radius:50px;margin:0 8%}
+        .footer{text-align:center;padding:60px;color:#444;border-top:1px solid #111}
+
+        .float{
+            position:fixed;bottom:30px;right:30px;
+            background:linear-gradient(135deg,#25D366,#128C7E);
+            padding:18px 25px;border-radius:50px;color:#fff;
+            font-weight:700;text-decoration:none;z-index:999;
+            box-shadow:0 15px 40px rgba(0,0,0,0.6);transition:0.3s
+        }
+        .float:hover{transform:scale(1.1)}
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">RYVEN</div>
+    <a href="#contact" class="btn">Start Project</a>
+</nav>
+
+<section class="hero">
+    <h1>Design Your <span>Legacy</span></h1>
+    <p>Premium visual storytelling for the modern creator. Specializing in high-performance posters and gaming aesthetics.</p>
+    <div style="display:flex; gap:20px">
+        <a href="#portfolio" class="btn">View Works</a>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <h2>Specializations</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🎨 Poster Design</h3>
+            <p>Cinematic visuals tailored for events, films, and brands.</p>
+        </div>
+        <div class="card">
+            <h3>🎮 Gaming Arts</h3>
+            <p>Custom banners and thumbnails that define your channel's identity.</p>
+        </div>
+        <div class="card">
+            <h3>✨ Brand Identity</h3>
+            <p>Clean, minimalist, and impactful assets for your business.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="section">
+    <h2>Portfolio</h2>
+    <div class="cards">
+        <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1536440136628-849c177e76a1')" aria-label="Visual Design Project 1"></div>
+        <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1542751371-adc38448a05e')" aria-label="Gaming Banner Project 2"></div>
+        <div class="portfolio-card" style="background-image:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7')" aria-label="Social Media Content Project 3"></div>
+    </div>
+</section>
+
+<section id="contact" class="section cta">
+    <h2>Ready to Level Up?</h2>
+    <p style="color:var(--muted);margin:25px 0">Currently accepting new projects for 2026.</p>
+    <button onclick="openWhatsApp()" class="btn">Let's Talk on WhatsApp</button>
+</section>
+
+<a href="#" onclick="openWhatsApp()" class="float">💬 Message Me</a>
+
+<div class="footer">
+    <p>© 2026 RYVEN STUDIO • Crafted with Precision</p>
+</div>
+
+<script>
+function openWhatsApp(){
+    const phone = "919784672932";
+    const text = "Hi RYVEN, I saw your portfolio and I'm interested in working with you!";
+    const url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(text)}`;
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
